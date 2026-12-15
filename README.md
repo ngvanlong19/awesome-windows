@@ -424,6 +424,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Open-source self-hosted game streaming server for use with Moonlight. [![Open-Source Software][oss]](https://github.com/LizardByte/Sunshine) ![star]
 * [TeamViewer](https://www.teamviewer.com/en) - Popular remote control software for desktop sharing and file transfer.
 * [mRemoteNG](https://mremoteng.org/) - Multi-protocol remote connections manager. ![Open-Source Software](/assets/opensource.svg)
+* [RunMacro](https://runmacro.app/en/macro-recorder/) - No-code Windows macro recorder, free auto clicker, and background Chrome automation studio.
 
 ## Screen Capture
 
